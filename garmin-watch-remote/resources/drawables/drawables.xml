@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <bitmap
+        id="LauncherIcon"
+        filename="camera_icon_blue.png"
+        dithering="none"
+        compress="true" />
+</drawables>

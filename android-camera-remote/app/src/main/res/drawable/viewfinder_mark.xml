@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="42dp" android:height="42dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:strokeColor="@color/garmin_blue" android:strokeWidth="2.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M5,15V8Q5,5 8,5H15 M33,5H40Q43,5 43,8V15 M43,33V40Q43,43 40,43H33 M15,43H8Q5,43 5,40V33 M24,14a10,10 0,1 0,0 20a10,10 0,1 0,0 -20 M24,20a4,4 0,0 1,4 4" />
+</vector>
