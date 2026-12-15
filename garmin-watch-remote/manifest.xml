@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest
+    xmlns:iq="http://www.garmin.com/xml/connectiq"
+    version="3">
+
+    <iq:application
+        id="9fe7c945c6334b34a9d6b4036acdf38f"
+        type="watch-app"
+        name="@Strings.AppName"
+        entry="CameraRemoteApp"
+        launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="6.0.0">
+
+        <iq:products>
+            <iq:product id="fenix843mm" />
+        </iq:products>
+
+        <iq:permissions>
+            <iq:uses-permission id="Communications" />
+        </iq:permissions>
+
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+
+        <iq:barrels />
+    </iq:application>
+</iq:manifest>

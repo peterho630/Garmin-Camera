@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#090F19</color>
+    <color name="white">#FFFFFF</color>
+    <color name="surface">#121212</color>
+    <color name="surface_raised">#131F30</color>
+    <color name="garmin_blue">#6CB6FF</color>
+    <color name="ready_green">#57E3AB</color>
+    <color name="warning">#FFB15D</color>
+    <color name="text_secondary">#ADBED5</color>
+    <color name="surface_line">#30455D</color>
+</resources>
